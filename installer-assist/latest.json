@@ -1,11 +1,15 @@
 {
     "version":  "1.2.12",
     "notes":  "DMX Gateway 90108 2.2.0 (masked passwords, read-only client id, DMX chip OTA via the COM chip, 409 trial countdown, refind after network change) and HSI Relay 90112 2.1.4 (firmware library entry, button help, no web page, project ID autofill guard).",
-    "pub_date":  "2026-12-01T09:22:21Z",
+    "pub_date":  "2026-12-01T09:22:36Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODBmc3BIeGZGUGNjTGNlV0hmWjVkalZmVHJTdDc3SjhVbzVSa0szYzZLdmtVdDkyVUtVcGxTWG95K2RPdFE1K2dGSG9yNHNNVTIzdEF0RkVqN0llS1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2OTMyCWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjEyX3g2NC1zZXR1cC5leGUKSXdwa3RsQ1M0Nm5Ka2xiQTVWS0hsMlFWbCt2MDRuaS9DTXRZY0EvdlBYc1VQYnVmelUrdGR3VDIwbXN3VWJaYVloeEV3Mi9lUllPcTF5Mmp6eTlkREE9PQo=",
                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.12/HSI-Device-Configurator_1.2.12_windows.exe"
-                                         }
+                                         },
+                      "android-aarch64":  {
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOCtPMGRjMVlFRWd6K01veHdSRkFYbHY4ZG5KWXBvak5La0tBVkRpVkhCWHBHYVlVR00ydDVxeWJWeVRkZTlYMFlLaUNmaVJ0RWpqUjF5S2YzWkJVOGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2OTQ1CWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjEyLWFybTY0LXJlbGVhc2UuYXBrCm9lVGlGQ05qN21lWStUMUdDVzI5N3BrcVltaDV0MGd5QWlqbVN3ano4RDJsaHBhUDBpYkNBZ1prcEkwbjd3MGpBazJXcEVsZUNPOVlTSlE3bmlNVUNnPT0K",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.12/HSI-Device-Configurator_1.2.12_android.apk"
+                                          }
                   }
 }
