@@ -1,20 +1,20 @@
 {
-  "version": "1.0.2",
-  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-  "pub_date": "2026-10-20T09:44:35Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-    }
-  },
-  "firmware": {
-    "version": "2026.11.27.1521",
-    "notes": "DMX Master 90108 NET + DMX 2.2.1 (FW35 group static colour no longer loses fixtures, FW36 MQTT reply stall fixed)",
-    "pub_date": "2026-11-27T15:22:21Z",
-    "entries": 62,
-    "size": 40013043,
-    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.11.27.1521/firmware-flasher-firmware_2026.11.27.1521.zip",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODdYWEtzR2FxblNVZHhnNDlwNVZhZkJ2WUZmOGNsc0hWcVhzeTlrSDB2OW9jMnJNbFk5dUtkakE2cWJFeUlrNGx2M2N5Mno1UHN1ZSt2akZ2Zk1Ra3drPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk1NzkyOTIyCWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcApDeUp3REhGOWdhWW0xcmpMVDB1RUYwY2pZOWV4blFCQWdPeGVaU1pkVE1yR0pjVDIrK2RwR05yQkNYazYrT2ZlUnBnWDVzQXl6UHU3MUFNcDdubXRCUT09Cg=="
-  }
+    "version":  "1.0.2",
+    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+    "pub_date":  "2026-10-20T09:44:35Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+                                         }
+                  },
+    "firmware":  {
+                     "version":  "2026.12.1.1135",
+                     "notes":  "Wall Display SQKFP + SQK6B 6.5.48: home slider real state (names, MIN/MAX, +/-), finger level / knob dim, Fonts setting, Modbus sync, scene page layout",
+                     "pub_date":  "2026-12-01T11:37:10Z",
+                     "entries":  62,
+                     "size":  40178970,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.1.1135/firmware-flasher-firmware_2026.12.1.1135.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHg4KytsM091K1cvOUt6Vys3aTBicEJYY2wxelJDRnphOG9nRkxDbXdORjdUb0pwSUlHa2lLWDVXRS9hdW5oZlFHWnBWSVJjWDVib2d4eHg2NTZGNHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI0OTgwCWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKLzJsSVBLMGxuQjRSNU04U2xJRklTRUhZTEkzZWw3NUtTblF4WnR4RU9QWEk3NmlxeVlUL09JVFQ3NURneEg2T21USkZNV3RicWlSM29NVk5MNXpGQlE9PQo="
+                 }
 }
