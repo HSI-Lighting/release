@@ -1,15 +1,11 @@
 {
-    "version":  "1.2.10",
-    "notes":  "1.2.10: Modbus Gateway - firmware updates found online (product 0x0308), no Name/Device ID/cloud server fields; WallkeyCore fade rate/time removed; X0103 shows its real firmware version.",
-    "pub_date":  "2026-11-09T09:30:45Z",
+    "version":  "1.2.12",
+    "notes":  "DMX Gateway 90108 2.2.0 (masked passwords, read-only client id, DMX chip OTA via the COM chip, 409 trial countdown, refind after network change) and HSI Relay 90112 2.1.4 (firmware library entry, button help, no web page, project ID autofill guard).",
+    "pub_date":  "2026-12-01T09:22:21Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODUrR0I4WEhQc0VvYU94MnJqTnAwQzNTc0R4U3NoMUovSzBhVXpReHV4ZzcvbllWYXZBNTNjVDZISmdKQ2hYdktzSndxei95dGZ0WmV3cVJQWTdtQkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MjE2NjIwCWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjEwX3g2NC1zZXR1cC5leGUKSGFqcXdDOWJkb3ZXcDQ0d0MzamtQUWgyVWV1Y1VKSy85eC9RSXArREFXUEU4V2NsWmxQcGxyK1FJbTJoWVhUb1BQbzNoa1lqeldoRUZMZEdKY0J2QUE9PQo=",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.10/HSI-Device-Configurator_1.2.10_windows.exe"
-                                         },
-                      "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHpUMGRkcVhkYllxN3YyY0ZrSnFuWWdqTXhwVzZ3NCsvRTdsekdDZ3lCN1M1OVprSG9SR0JEMGo1VEpSSktiZTJFV1lzTjNmTXVVWjNrTGRzRmZLc0FzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk0MjE2NjMzCWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjEwLWFybTY0LXJlbGVhc2UuYXBrCmVEazltZHFjSzdKbzJGS0NqSWs0MHJyMUhmSjV0dGZWK2pnWFhtZEkzOTJ5V2l4aGpnR2czSllKZ0Q0RlkxUWtBMGVkR09NeFJKU3hOOEkzUjRyTkFRPT0K",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.10/HSI-Device-Configurator_1.2.10_android.apk"
-                                          }
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODBmc3BIeGZGUGNjTGNlV0hmWjVkalZmVHJTdDc3SjhVbzVSa0szYzZLdmtVdDkyVUtVcGxTWG95K2RPdFE1K2dGSG9yNHNNVTIzdEF0RkVqN0llS1FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2OTMyCWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjEyX3g2NC1zZXR1cC5leGUKSXdwa3RsQ1M0Nm5Ka2xiQTVWS0hsMlFWbCt2MDRuaS9DTXRZY0EvdlBYc1VQYnVmelUrdGR3VDIwbXN3VWJaYVloeEV3Mi9lUllPcTF5Mmp6eTlkREE9PQo=",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.12/HSI-Device-Configurator_1.2.12_windows.exe"
+                                         }
                   }
 }
