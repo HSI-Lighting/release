@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.7",
-    "notes":  "DMX Gateway 90108 2.2.0 and HSI Relay 90112 2.1.4 screens: masked passwords with Remove, read-only client id, button and LED help, project ID autofill guard.",
-    "pub_date":  "2026-12-01T09:22:52Z",
+    "version":  "1.3.8",
+    "notes":  "KNX gateway: pick the KNX scene (ETS Scene 1-64) that recalls each Dali scene; one keypad scene group can now recall several Dali scenes, and two on the same KNX scene are flagged before saving.",
+    "pub_date":  "2026-12-04T06:09:13Z",
     "platforms":  {
                       "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODdtNXA0eWxxMzE0UnlrV251cWQwZHFWN1V4K3dVZ3NRSktxZTdUVEhVU3hvSUtSaTl4eXErMTk1dEJJaWdobHRra3VnQ3BvcjNNV1RQakd5amhzVWdnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTE2OTYxCWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy43LWFybTY0LXJlbGVhc2UuYXBrCm1oeDBLU2svekR2bjAxTEh2QzZMeWFYUnpGendxRExpTzdoM2xFWllDemRHTWRKd2lSTE8ySDd4UzFSblJMS0xlMmw3d2hmSlYwMmlydHhXS2lMZ0R3PT0K",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.7/HSI-BLE-Device-Config_1.3.7_android.apk"
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODhlSnkxeFdFeXBwcDNoTlZBUlBlMEJFajJxZTBseEU5MlZMdHlzSVUycUtlR09Hd1RPZHkrVTdOOWZmN011bnlHSE9VUmNEZGE2UDh4cG1pODhwL3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY0NTQyCWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy44LWFybTY0LXJlbGVhc2UuYXBrCmdjb0dRNU5ObkxzdmVnSi9KaHlDdzNvS3pzTzNjZmlHVTJEVTM0MURvczhHeFZldXE4THN3WHBwQUJLTXpFS29iK2NzV3YrMXV6L0RNTy9rWTNyd0R3PT0K",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.8/HSI-BLE-Device-Config_1.3.8_android.apk"
                                           }
                   }
 }
