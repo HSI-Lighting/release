@@ -1,11 +1,15 @@
 {
     "version":  "1.2.13",
     "notes":  "KNX gateway: pick the KNX scene (ETS Scene 1-64) that recalls each Dali scene; one keypad scene group can now recall several Dali scenes, and two on the same KNX scene are flagged before saving.",
-    "pub_date":  "2026-12-04T06:08:44Z",
+    "pub_date":  "2026-12-04T06:08:59Z",
     "platforms":  {
                       "windows-x86_64":  {
                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOCtMMGRuUWljTGlLWllvejhtRi9wUHhUeFlhOVErOWc1MmpkMzh5ZlZwVzArSmRFaFdsMmFPMFEzT05FUnJ4WXNDV1dKd3psVjVoalQ3K29ZNUx1MFFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY0NTE2CWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjEzX3g2NC1zZXR1cC5leGUKVklmZmJMZTZpdGxGK1lWV1QxbnVXKzdLUmNMYzdBN2ZUeTJlTWVPR1VaR0pHSlV4TlVyU1M1dWd6aG5Qc2RsYVkwZUlVbmROblA3N2ludjdFNzllQmc9PQo=",
                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.13/HSI-Device-Configurator_1.2.13_windows.exe"
-                                         }
+                                         },
+                      "android-aarch64":  {
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODQ1WmEyL21FZnJGWFZjbFFoSTNqVDRhKzRSV0J0a0pmN1ZVVk5oT1ZSay9aQXpQV3hVWGd2ZkVoQmJ6VjY4NWRiZzBpZzBTclNtNlhmNElSWnFBUUFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY0NTI4CWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjEzLWFybTY0LXJlbGVhc2UuYXBrCnhlaGU1dWZPNmphNUI4bCtFUFlNNGVnMU9FZVdFL0xvSVdsVTJZVFk5NTRyQndZbE1kUC9WRkt3YytLUjNUNzIwSjhzODJKbDJxRWdTU3Baa3ViaEJ3PT0K",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.13/HSI-Device-Configurator_1.2.13_android.apk"
+                                          }
                   }
 }
