@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.8",
-    "notes":  "KNX gateway: pick the KNX scene (ETS Scene 1-64) that recalls each Dali scene; one keypad scene group can now recall several Dali scenes, and two on the same KNX scene are flagged before saving.",
-    "pub_date":  "2026-12-04T06:09:13Z",
+    "version":  "1.3.9",
+    "notes":  "Set the clock: Wall Display (Date \u0026 time card, over Bluetooth and the network; a typed time is read in the panel\u0027s own time zone) and 90111 DALI gateway (through its MQTT broker, topic time - sets every 90111 on that broker).",
+    "pub_date":  "2026-12-04T13:33:39Z",
     "platforms":  {
                       "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODhlSnkxeFdFeXBwcDNoTlZBUlBlMEJFajJxZTBseEU5MlZMdHlzSVUycUtlR09Hd1RPZHkrVTdOOWZmN011bnlHSE9VUmNEZGE2UDh4cG1pODhwL3dNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY0NTQyCWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy44LWFybTY0LXJlbGVhc2UuYXBrCmdjb0dRNU5ObkxzdmVnSi9KaHlDdzNvS3pzTzNjZmlHVTJEVTM0MURvczhHeFZldXE4THN3WHBwQUJLTXpFS29iK2NzV3YrMXV6L0RNTy9rWTNyd0R3PT0K",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.8/HSI-BLE-Device-Config_1.3.8_android.apk"
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODMvNGRTaFA4OWo4THlxMXBCYmQxNVhiQWVCbmVVSjlLelVJTlc1STZ0b05vSkRWNTl3eHBkSCtSOTBYaVdCWEdtYlBwZGwybmJ0RzhBcHNvaVZuMXdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxMjEwCWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy45LWFybTY0LXJlbGVhc2UuYXBrCmZUbzYzYnRGWHlTQWxBQW9PWmliU3doc0xNTnh5Yng1UTE1cDh1V3V6Vjdoay9vb3FadnJNMHMrU2NaclhoVDlFS2wxdldsRUFhUzdsbkhOalRWbkFBPT0K",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.9/HSI-BLE-Device-Config_1.3.9_android.apk"
                                           }
                   }
 }
