@@ -1,20 +1,20 @@
 {
-    "version":  "1.0.2",
-    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-    "pub_date":  "2026-10-20T09:44:35Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-                                         }
-                  },
-    "firmware":  {
-                     "version":  "2026.12.1.1135",
-                     "notes":  "Wall Display SQKFP + SQK6B 6.5.48: home slider real state (names, MIN/MAX, +/-), finger level / knob dim, Fonts setting, Modbus sync, scene page layout",
-                     "pub_date":  "2026-12-01T11:37:10Z",
-                     "entries":  62,
-                     "size":  40178970,
-                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.1.1135/firmware-flasher-firmware_2026.12.1.1135.zip",
-                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHg4KytsM091K1cvOUt6Vys3aTBicEJYY2wxelJDRnphOG9nRkxDbXdORjdUb0pwSUlHa2lLWDVXRS9hdW5oZlFHWnBWSVJjWDVib2d4eHg2NTZGNHdzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MTI0OTgwCWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKLzJsSVBLMGxuQjRSNU04U2xJRklTRUhZTEkzZWw3NUtTblF4WnR4RU9QWEk3NmlxeVlUL09JVFQ3NURneEg2T21USkZNV3RicWlSM29NVk5MNXpGQlE9PQo="
-                 }
+  "version": "1.0.2",
+  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+  "pub_date": "2026-10-20T09:44:35Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+    }
+  },
+  "firmware": {
+    "version": "2026.12.4.619",
+    "notes": "Modbus WiFi 90122 + E740K V2.1.0, W5500 Modbus Eth+WiFi V2.3.0: unified MQTT spec rev 3.22, no web pages, bench fixes (bench-tested 01-04 Dec 2026)",
+    "pub_date": "2026-12-04T06:19:53Z",
+    "entries": 62,
+    "size": 40487501,
+    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.4.619/firmware-flasher-firmware_2026.12.4.619.zip",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODNLemsveUJLSTVvUXAwY3lQK2NHWUpJZnFtUGlBWVlURFVZRnp6UlJJRVFPZC9INXBqc21zSzBwUnRzb09KazAwV21ubVptR2E1d1dsUUdyV3JublFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzY1MTY5CWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcApOb0ljRDZsNllyUTR1S2NLTzhpb0ovcWNzUnp4K09pU0JDc0ZJRGZ3UlhhVFRObkJwL2tWQ3J0QXlmM3pYdU8wM2YvbkNYM2ZCRUt1bjViVEVaOG5EUT09Cg=="
+  }
 }
