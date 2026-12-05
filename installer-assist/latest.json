@@ -1,15 +1,11 @@
 {
-    "version":  "1.2.14",
-    "notes":  "Set the clock: Wall Display (Date \u0026 time card, over Bluetooth and the network; a typed time is read in the panel\u0027s own time zone) and 90111 DALI gateway (through its MQTT broker, topic time - sets every 90111 on that broker).",
-    "pub_date":  "2026-12-04T13:33:26Z",
+    "version":  "1.2.15",
+    "notes":  "Wall Display curtains: Type choice - V1 Modbus master (default) or V0 Wi-Fi curtain (its own Wi-Fi; only a Curtain ID, commands over MQTT on the project topic Curtain/In). V0 needs Wall Display firmware with V0 curtains.",
+    "pub_date":  "2026-12-05T10:55:54Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODlUa08wc3A3bjR2SlZBa2c2NFJkYk5zUUtweS9odmh6OS82L2dVa3VzdldYRExhT3RyaG5PR0lyL3ExYzMxQjVuRVoxdFAwQjBqUGNYZkw4c3E3UWdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxMTgzCWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjE0X3g2NC1zZXR1cC5leGUKcEhTa09zRWJBNWpMMVYzaFk0Wlo2dkMranVWWE9rdE9nQVB5L0pmOE4xeHBUb2IwTFBhZkNCMDNneUdkUFZVYjhqSjllY2M4Z1BaWDRUOFVEUEtHQ2c9PQo=",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.14/HSI-Device-Configurator_1.2.14_windows.exe"
-                                         },
-                      "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHlnaXhJNjRCT0xMdDdmZzRGOHp6Nnk4QWpLUXJHMjFIUWd1YmI0YTNObjJYUkttbmdDSU8vRmsrcmRXVjJUTDIzZmtKZUp5ZG1JQW1YanFCMENzVkFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2MzkxMTk2CWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjE0LWFybTY0LXJlbGVhc2UuYXBrCjhGdTUxRi8rZFZ4ME5FM05VVXJHK2JwdU0rOWZjRUdrZUFTREI4WGJqWDZtMWFveHlDYi9JNk1sZTh5SGNMaHB4cDYrRXJLeWovLzVBRWJWb1FvTUJRPT0K",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.14/HSI-Device-Configurator_1.2.14_android.apk"
-                                          }
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHpmSnk4ZzBzT3V3aWtpMWdiY1pwbXVrcFZiMjY4WEl3RmdPQW43c1ZiVnZGaTZjZVpQemlmUXJ2UHlub0dIR0FIZ25HKzljRy9MYlJ4NEd3aW9MYVEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY4MTQ1CWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjE1X3g2NC1zZXR1cC5leGUKaTl3clk1NGw4SFUxclA3V3Y1Q0hOY21rdUZYOEtiV1ErNE1NeGM3cDdmMXh1bkI5c0xpTjE2QXkvTm9WWDViWXhlb2FOMmY2UXR4c0lYSGlMR1lHQ0E9PQo=",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.15/HSI-Device-Configurator_1.2.15_windows.exe"
+                                         }
                   }
 }
