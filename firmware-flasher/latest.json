@@ -9,12 +9,12 @@
                                          }
                   },
     "firmware":  {
-                     "version":  "2026.12.5.1107",
-                     "notes":  "Wall Display SQKFP + SQK6B 6.5.50: V0 curtains (own Wi-Fi) beside V1 Modbus (wd-v6.5.50, de73cb1)",
-                     "pub_date":  "2026-12-05T11:08:33Z",
-                     "entries":  62,
-                     "size":  40021580,
-                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.5.1107/firmware-flasher-firmware_2026.12.5.1107.zip",
-                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHdYSFNUTTlZMWhuOHdlSHFpMU8xa0ZYbk9ORFFZRFcxc3N5NlRHaTdPYmdMNFk3b0hRTFdBc3ROcjBYQUlUR3kxZGoxNkp1bFo4clp4aklnOThGOEFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NDY4ODk0CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKYVFGYkVwSEZ3Q2dCM0xJYitqeGE0dklXNUlSZHE0dzlFNlVkVlB3VXdNTXMyNFFyR3IvL3E2bytDM2xGOU85b3U3V25wTlRoSzNjbXJkZU83MG1EQ1E9PQo="
+                     "version":  "2026.12.7.1119",
+                     "notes":  "X0103 REBUILD2 V1.4.4 (colour read after QUERY ACTUAL LEVEL, D59; mdns.running; 1.4.2 + 1.3.5 kept) + Wall Display SQKFP/SQK6B V6.5.51 (wd-v6.5.51)",
+                     "pub_date":  "2026-12-07T11:28:44Z",
+                     "entries":  65,
+                     "size":  41636784,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.7.1119/firmware-flasher-firmware_2026.12.7.1119.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOCtEMTBKK3M4S1NhenBmaHU5RDhwZ2tIb1hYa0JldVFWS3hkSkg2L3ExZVpsMDY0YnAyZ0puN0RtVlJKQVlha3I0bk5VQ2pMakg2eWUwT2F4UHZXMHdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NjQyODk3CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKUncvaUkyQk9UTlcrdGtqejFBVUlXVjZ4UElqVnpXaFpEWm1KYms4ZlBuazNTblNMbk9OUXljTEJsRFNOTjhJeGNnVVQ3SEExS3JTMkkwZmpieERtRHc9PQo="
                  }
 }
