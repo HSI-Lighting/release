@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.08.2",
-    "installer":  "AutoRASM_Setup_2026.12.08.2.exe",
-    "sha256":  "c86ccc4706002fcde71e36d789e2dbb3dd769f689488abe6091ee4f0d142bf33",
-    "size":  46813337,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.2/AutoRASM_Setup_2026.12.08.2.exe",
-    "notes":  "In-app update: update install command; failed installs are explained in the history"
+    "version":  "2026.12.08.3",
+    "installer":  "AutoRASM_Setup_2026.12.08.3.exe",
+    "sha256":  "be5af8538295ed1f753f8d47de9944514d63789597540d66410e0ee0cda70877",
+    "size":  46796303,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.3/AutoRASM_Setup_2026.12.08.3.exe",
+    "notes":  "Plots: one PDF fill path per text run (EASTMAN 3.8M fills down to about 2,000)"
 }
