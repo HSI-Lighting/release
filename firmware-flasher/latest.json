@@ -1,20 +1,20 @@
 {
-  "version": "1.0.2",
-  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-  "pub_date": "2026-10-20T09:44:35Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-    }
-  },
-  "firmware": {
-    "version": "2026.12.8.545",
-    "notes": "DMX Master 90108 2.4.2: network chip on AsyncTCP 3.5.0 - no restarts from the old library's deadlock, no crash when web requests are given up during heavy traffic.",
-    "pub_date": "2026-12-08T05:46:06Z",
-    "entries": 65,
-    "size": 41636884,
-    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.8.545/firmware-flasher-firmware_2026.12.8.545.zip",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODNMNXZDaitsOVVDeXZFY1RqTDI1SFQ3aC9TbWd2Nmd6UUJoTHFtZ0tYTGpkemkyRW80NXlGdXJ2TzY4SGYyTC8zZk9USWdsV3l3QWFxTXFkeTJsU1FBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzA4NzQ0CWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcApDaU5Tc1ZnQkQ1VTVYbE1COVNPVlV0ZjArSVhzUSsyZVJldXRtdkI0aDhkRGxOeVlGWjZ1cDdmQzc2aWpJOXVaOFE4aDg2Q1NPd0RaR0dUd0lSYzZEdz09Cg=="
-  }
+    "version":  "1.0.2",
+    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+    "pub_date":  "2026-10-20T09:44:35Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+                                         }
+                  },
+    "firmware":  {
+                     "version":  "2026.12.8.759",
+                     "notes":  "Firmware library 2026.12.8.759 (71 firmware)",
+                     "pub_date":  "2026-12-08T08:00:34Z",
+                     "entries":  71,
+                     "size":  44735845,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.8.759/firmware-flasher-firmware_2026.12.8.759.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOCtLdjVEanhuVmNWK3VqSnoyMkQ2Qm9DNnZhek9CdUZjRG5jQlhPTHQzQWtNZHRkaURHOVRWbEFIQTJvL0RlQldVL0lUZXpKK21JTmI0M1ZmQy9EeUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE2Nzk0CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKcW5IeWUyVDVHMUNla1lMNE1oaFVtUVZMNUF6WmVqZDI0MDU0RTBUeHhKM2Y2bFJ6YlRERjQ2MW00VFcyR2J4Y2RVWHpFRVJYeW8xMWhaNDdPUk9sREE9PQo="
+                 }
 }
