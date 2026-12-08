@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.08.1",
-    "installer":  "AutoRASM_Setup_2026.12.08.1.exe",
-    "sha256":  "7af230a4b1444972fb0131dbe3731c88baf40d9ebeb4c5d90fc3b586c9a11d75",
-    "size":  46803299,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.1/AutoRASM_Setup_2026.12.08.1.exe",
-    "notes":  "First release with in-app updates (GitHub + Dropbox folder)."
+    "version":  "2026.12.08.2",
+    "installer":  "AutoRASM_Setup_2026.12.08.2.exe",
+    "sha256":  "c86ccc4706002fcde71e36d789e2dbb3dd769f689488abe6091ee4f0d142bf33",
+    "size":  46813337,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.2/AutoRASM_Setup_2026.12.08.2.exe",
+    "notes":  "In-app update: update install command; failed installs are explained in the history"
 }
