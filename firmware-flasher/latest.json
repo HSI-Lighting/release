@@ -9,12 +9,12 @@
                                          }
                   },
     "firmware":  {
-                     "version":  "2026.12.8.759",
-                     "notes":  "Firmware library 2026.12.8.759 (71 firmware)",
-                     "pub_date":  "2026-12-08T08:00:34Z",
-                     "entries":  71,
-                     "size":  44735845,
-                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.8.759/firmware-flasher-firmware_2026.12.8.759.zip",
-                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOCtLdjVEanhuVmNWK3VqSnoyMkQ2Qm9DNnZhek9CdUZjRG5jQlhPTHQzQWtNZHRkaURHOVRWbEFIQTJvL0RlQldVL0lUZXpKK21JTmI0M1ZmQy9EeUFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzE2Nzk0CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKcW5IeWUyVDVHMUNla1lMNE1oaFVtUVZMNUF6WmVqZDI0MDU0RTBUeHhKM2Y2bFJ6YlRERjQ2MW00VFcyR2J4Y2RVWHpFRVJYeW8xMWhaNDdPUk9sREE9PQo="
+                     "version":  "2026.12.8.1220",
+                     "notes":  "MQTTBROKER NET V1.0.0: HSI ESP MQTT Broker V3 first release (MQTT_Broker_ESP af32a25, tag v1.0.0)",
+                     "pub_date":  "2026-12-08T12:21:34Z",
+                     "entries":  72,
+                     "size":  46092153,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.8.1220/firmware-flasher-firmware_2026.12.8.1220.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODBFa1RFYnFoZ1c2U1VaczEvV3Rzdk5qSEh5WnJYWURnNDNqWWJnWWVjalVEZS9NRkhVemRwWVNEdHVIanNvOHpnY2E0QjdtckVsdnQ5a0hmV2VvRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMyNDcwCWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKVlJFbk84empydFNLZW5vRC9oNzd2Tk93NUpYZ01xay9vdGd6WUxkUDFXRzFuallheUR6SDgwbDU2K1M0TGI0QzNGWUNnRG80c2NvbmdSU3hCc3ptRFE9PQo="
                  }
 }
