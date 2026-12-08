@@ -68,6 +68,9 @@ here by its exact entry name. Prefer a `[HSI BUILDS]` entry for anything new.
 | 90111-Morteza DALI 2026-08-03 | 90111 original firmware, DALI micro |
 | 90111 DALI V2.3.2 | 90111 DALI micro |
 | 90111 DALI V2.4.0 | 90111 DALI micro (REBUILD2 2.4.0; the micros take no OTA) |
+| 90111 DALI V2.4.3 | 90111 DALI micro (REBUILD2 2.4.2, micro code 2.4.3; the micros take no OTA) |
+| 90111 NET V2.4.0 | 90111 REBUILD2 V2.4.0, COM: previous release kept for the Flasher (2026-12-08, when 2.4.2 was released); V2.4.2 is the OTA build |
+| 90111 UI V2.4.0 | 90111 REBUILD2 V2.4.0, panel: previous release kept for the Flasher (2026-12-08); V2.4.2 is the OTA build |
 | 90111 NET V2.3.2 | 90111 REBUILD2 V2.3.2, COM: previous release kept for the Flasher (owner 2026-11-17); V2.4.0 is the OTA build |
 | 90111 UI V2.3.2 | 90111 REBUILD2 V2.3.2, panel: previous release kept for the Flasher (owner 2026-11-17); V2.4.0 is the OTA build |
 | alireza_X0103 build_01 12-Aug-2026 COM | X0103 original firmware, COM |
@@ -78,9 +81,12 @@ here by its exact entry name. Prefer a `[HSI BUILDS]` entry for anything new.
 | DALI Slave 90113 | DALI Slave 90113 |
 | DALI Slave 90113 Artlume DT6 18V 300mA | DALI Slave 90113 for the Artlume 18 V 300 mA light, 24 V only, reworked board (R10 2R, D4 10 V); DT6 build c7ba80a (HSI--DALI-Library atmega; same image as 08835ab) |
 | WallkeyCore V4.8 26-OCT2026DEBUG | WallkeyCore debug build |
-| X0103 DALI V1.3.5 | X0103 REBUILD2 V1.3.5, DALI chip: previous release kept for the Flasher (owner 2026-11-11); V1.4.4 is the OTA build |
+| X0103 DALI V1.3.5 | X0103 REBUILD2 V1.3.5, DALI chip: previous release kept for the Flasher (owner 2026-11-11); V1.4.5 is the OTA build |
 | X0103 NET V1.3.5 | X0103 REBUILD2 V1.3.5, COM: previous release kept for the Flasher (owner 2026-11-11) |
 | X0103 UI V1.3.5 | X0103 REBUILD2 V1.3.5, panel: previous release kept for the Flasher (owner 2026-11-11) |
 | X0103 DALI V1.4.2 | X0103 REBUILD2 V1.4.2, DALI chip: previous release kept for the Flasher (2026-12-07, when 1.4.4 was released) |
 | X0103 NET V1.4.2 | X0103 REBUILD2 V1.4.2, COM: previous release kept for the Flasher (2026-12-07) |
 | X0103 UI V1.4.2 | X0103 REBUILD2 V1.4.2, panel: previous release kept for the Flasher (2026-12-07) |
+| X0103 DALI V1.4.4 | X0103 REBUILD2 V1.4.4, DALI chip: previous release kept for the Flasher (2026-12-08, when 1.4.5 was released) |
+| X0103 NET V1.4.4 | X0103 REBUILD2 V1.4.4, COM: previous release kept for the Flasher (2026-12-08) |
+| X0103 UI V1.4.4 | X0103 REBUILD2 V1.4.4, panel: previous release kept for the Flasher (2026-12-08) |
