@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.08.4",
-    "installer":  "AutoRASM_Setup_2026.12.08.4.exe",
-    "sha256":  "032da91e14d111fab08ccf9643bd8b518cbb91e67ed6065deb3be154a6bcd416",
-    "size":  46800310,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.4/AutoRASM_Setup_2026.12.08.4.exe",
-    "notes":  "Import: an invisible attribute definition no longer draws (the extra PLANT text); Dropbox keeps the newest 3 installers"
+    "version":  "2026.12.08.5",
+    "installer":  "AutoRASM_Setup_2026.12.08.5.exe",
+    "sha256":  "ecb3a35c8fe48815f573668eca95deb44381d451a3b3ecf4261769f681d1b6f8",
+    "size":  46854546,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.5/AutoRASM_Setup_2026.12.08.5.exe",
+    "notes":  "Invisible attributes no longer draw on screen (the extra PLANT text); new ATTDISP command (Normal/ON/OFF); text plots as real PDF text"
 }
