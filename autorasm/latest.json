@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.09.2",
-    "installer":  "AutoRASM_Setup_2026.12.09.2.exe",
-    "sha256":  "bcbb99aaef23426397397607562cec4eb1bb06872d913e74f071922c6650a289",
-    "size":  46849294,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.2/AutoRASM_Setup_2026.12.09.2.exe",
-    "notes":  "Double-click a text or multiline text on a layout (paper space) to edit it in place, like AutoCAD. Layouts that store no viewport now print the drawing, while title-page layouts print only their page."
+    "version":  "2026.12.09.3",
+    "installer":  "AutoRASM_Setup_2026.12.09.3.exe",
+    "sha256":  "35a7caf760bd43410f42c2c4b86dc949dadb35f1535a36d1730528943ac9275d",
+    "size":  46861700,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.3/AutoRASM_Setup_2026.12.09.3.exe",
+    "notes":  "Dimension styles keep their custom arrows (architectural ticks, dots, open arrows) and dimension linetypes when saved as DXF, so AutoCAD redraws the dimensions the same way."
 }
