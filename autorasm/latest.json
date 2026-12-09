@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.08.5",
-    "installer":  "AutoRASM_Setup_2026.12.08.5.exe",
-    "sha256":  "ecb3a35c8fe48815f573668eca95deb44381d451a3b3ecf4261769f681d1b6f8",
-    "size":  46854546,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.08.5/AutoRASM_Setup_2026.12.08.5.exe",
-    "notes":  "Invisible attributes no longer draw on screen (the extra PLANT text); new ATTDISP command (Normal/ON/OFF); text plots as real PDF text"
+    "version":  "2026.12.09.1",
+    "installer":  "AutoRASM_Setup_2026.12.09.1.exe",
+    "sha256":  "e169f54ae3e522811425fccba0e1bb2c1f473fc1f98ca91d5d6d47998bc3ebc4",
+    "size":  46833783,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.1/AutoRASM_Setup_2026.12.09.1.exe",
+    "notes":  "The command line now suggests ATTDISP and about 35 more commands that worked but were never offered (ATTDEF, ATTEDIT, ARRAY, GROUP, PUBLISH, PROPERTIES and others)"
 }
