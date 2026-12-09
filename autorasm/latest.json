@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.09.4",
-    "installer":  "AutoRASM_Setup_2026.12.09.4.exe",
-    "sha256":  "38efc1754e226345aa82413e07290270912f103a816ba59862d9d6b3227093ff",
-    "size":  46872854,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.4/AutoRASM_Setup_2026.12.09.4.exe",
-    "notes":  "Dimensions keep their own settings (alternate units, fixed extension lines, rotated or moved text) when saved, so AutoCAD redraws them as in the original drawing. Drawings saved by this version need this version or newer to open."
+    "version":  "2026.12.09.5",
+    "installer":  "AutoRASM_Setup_2026.12.09.5.exe",
+    "sha256":  "5b3aa7a81aeb50ea339a7e5694cb5f43104901eeb9aad2d8d1cc8f47da2a9a34",
+    "size":  46871828,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.5/AutoRASM_Setup_2026.12.09.5.exe",
+    "notes":  "Zooming in and out of large drawings no longer makes objects disappear and reappear: the last picture stays on screen until the new one is ready."
 }
