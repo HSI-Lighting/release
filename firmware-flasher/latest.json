@@ -1,20 +1,20 @@
 {
-    "version":  "1.0.2",
-    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-    "pub_date":  "2026-10-20T09:44:35Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-                                         }
-                  },
-    "firmware":  {
-                     "version":  "2026.12.8.1220",
-                     "notes":  "MQTTBROKER NET V1.0.0: HSI ESP MQTT Broker V3 first release (MQTT_Broker_ESP af32a25, tag v1.0.0)",
-                     "pub_date":  "2026-12-08T12:21:34Z",
-                     "entries":  72,
-                     "size":  46092153,
-                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.8.1220/firmware-flasher-firmware_2026.12.8.1220.zip",
-                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODBFa1RFYnFoZ1c2U1VaczEvV3Rzdk5qSEh5WnJYWURnNDNqWWJnWWVjalVEZS9NRkhVemRwWVNEdHVIanNvOHpnY2E0QjdtckVsdnQ5a0hmV2VvRlFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2NzMyNDcwCWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKVlJFbk84empydFNLZW5vRC9oNzd2Tk93NUpYZ01xay9vdGd6WUxkUDFXRzFuallheUR6SDgwbDU2K1M0TGI0QzNGWUNnRG80c2NvbmdSU3hCc3ptRFE9PQo="
-                 }
+  "version": "1.0.2",
+  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+  "pub_date": "2026-10-20T09:44:35Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+    }
+  },
+  "firmware": {
+    "version": "2026.12.9.756",
+    "notes": "DMX Master 90108 2.4.3 (NET + DMX): Ethernet driver hsi-v1.0.2 - no deaf Ethernet / watchdog restart after a receive desync (FW41), back on the network in ~5 s after a restart on a busy network instead of 64 s (FW42), no ipc1 stack panic right after a restart (FW43), Ethernet SPI 16 MHz.",
+    "pub_date": "2026-12-09T07:57:12Z",
+    "entries": 72,
+    "size": 46092258,
+    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.9.756/firmware-flasher-firmware_2026.12.9.756.zip",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHg5YUFSQU1QNVYwU29VYlM3cnB0UjZOaUJRczk0ZXZsYU1rTDB4SjVrciszdnBrNGNVbml1ZTN0bFpSODF4Q1pIM2JGWXVjTUdPYWNDaEltRWQ5cGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAzMDExCWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcAo5ZUZJK2J3eXpNNGpsaGJDdlNMdHFnSW1Rc05DcDNUenNLTWh5L0c4UTBtZjEyWlhtMnpIR0h0T1dycVlUbWFHWDV0alBjQUwxTXZTYlNQNXlVTGxBUT09Cg=="
+  }
 }
