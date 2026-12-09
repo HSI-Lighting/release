@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.09.3",
-    "installer":  "AutoRASM_Setup_2026.12.09.3.exe",
-    "sha256":  "35a7caf760bd43410f42c2c4b86dc949dadb35f1535a36d1730528943ac9275d",
-    "size":  46861700,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.3/AutoRASM_Setup_2026.12.09.3.exe",
-    "notes":  "Dimension styles keep their custom arrows (architectural ticks, dots, open arrows) and dimension linetypes when saved as DXF, so AutoCAD redraws the dimensions the same way."
+    "version":  "2026.12.09.4",
+    "installer":  "AutoRASM_Setup_2026.12.09.4.exe",
+    "sha256":  "38efc1754e226345aa82413e07290270912f103a816ba59862d9d6b3227093ff",
+    "size":  46872854,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.4/AutoRASM_Setup_2026.12.09.4.exe",
+    "notes":  "Dimensions keep their own settings (alternate units, fixed extension lines, rotated or moved text) when saved, so AutoCAD redraws them as in the original drawing. Drawings saved by this version need this version or newer to open."
 }
