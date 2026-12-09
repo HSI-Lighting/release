@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.09.1",
-    "installer":  "AutoRASM_Setup_2026.12.09.1.exe",
-    "sha256":  "e169f54ae3e522811425fccba0e1bb2c1f473fc1f98ca91d5d6d47998bc3ebc4",
-    "size":  46833783,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.1/AutoRASM_Setup_2026.12.09.1.exe",
-    "notes":  "The command line now suggests ATTDISP and about 35 more commands that worked but were never offered (ATTDEF, ATTEDIT, ARRAY, GROUP, PUBLISH, PROPERTIES and others)"
+    "version":  "2026.12.09.2",
+    "installer":  "AutoRASM_Setup_2026.12.09.2.exe",
+    "sha256":  "bcbb99aaef23426397397607562cec4eb1bb06872d913e74f071922c6650a289",
+    "size":  46849294,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.2/AutoRASM_Setup_2026.12.09.2.exe",
+    "notes":  "Double-click a text or multiline text on a layout (paper space) to edit it in place, like AutoCAD. Layouts that store no viewport now print the drawing, while title-page layouts print only their page."
 }
