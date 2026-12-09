@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.09.5",
-    "installer":  "AutoRASM_Setup_2026.12.09.5.exe",
-    "sha256":  "5b3aa7a81aeb50ea339a7e5694cb5f43104901eeb9aad2d8d1cc8f47da2a9a34",
-    "size":  46871828,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.5/AutoRASM_Setup_2026.12.09.5.exe",
-    "notes":  "Zooming in and out of large drawings no longer makes objects disappear and reappear: the last picture stays on screen until the new one is ready."
+    "version":  "2026.12.09.6",
+    "installer":  "AutoRASM_Setup_2026.12.09.6.exe",
+    "sha256":  "a3c041869416ccabf0e5d32538d42fd27df713ed43b687e8bf76c9aeccad06be",
+    "size":  46877313,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.09.6/AutoRASM_Setup_2026.12.09.6.exe",
+    "notes":  "STRETCH now works like AutoCAD: each object is stretched by the window or polygon that selected it, and arcs keep their height. In CPU mode, large drawings show the drawing in its own colours while moving instead of grey boxes."
 }
