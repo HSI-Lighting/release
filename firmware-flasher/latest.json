@@ -1,20 +1,20 @@
 {
-    "version":  "1.0.2",
-    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-    "pub_date":  "2026-10-20T09:44:35Z",
-    "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-                                         }
-                  },
-    "firmware":  {
-                     "version":  "2026.12.9.843",
-                     "notes":  "Firmware library 2026.12.9.843 (73 firmware)",
-                     "pub_date":  "2026-12-09T08:44:37Z",
-                     "entries":  73,
-                     "size":  47545826,
-                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.9.843/firmware-flasher-firmware_2026.12.9.843.zip",
-                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHc2WHZtdXd5VXlRVkl2bS9VdUxvdlNUamdJRWMvZU9ETzgwN1ZyeGpFb0dhUldUZG9iSWcyLzZzamNTVVNjQlpkTXVCb0dvSGM3S1YxNXJJbUhibmdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODA1ODQzCWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKbFp4QUJweUtma2NFcWdvUytiNFJDTHZmWjljWHRUU2Zzclc0dEhrdTRxN3BNZGx1SGFheWoxWVJTUHEwcExYeXpXaXBOdi9yQURsY1NXdG5MU3BHRHc9PQo="
-                 }
+  "version": "1.0.2",
+  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+  "pub_date": "2026-10-20T09:44:35Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+    }
+  },
+  "firmware": {
+    "version": "2026.12.10.1151",
+    "notes": "Relay 90112 NET V2.1.5",
+    "pub_date": "2026-12-10T11:53:02Z",
+    "entries": 73,
+    "size": 47546666,
+    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.10.1151/firmware-flasher-firmware_2026.12.10.1151.zip",
+    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHlyNDNLaTROcGlDQzBqaHRWWm9NRU9Yd2Q4NXN6bnNlRGdnZEo0YXVTbEhPZFFuTTVpOGh4UGxjOVlBZUpreEZLOU1pWW0vMkM3YzBBbTNaUGV2dWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAzNTYxCWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcAp2Y2Z4Uy9GUlR6YWtzQ2xKZjdqSmFGQmIvTzJWZzlGZDFDd1JwZmNwVDQ3VkVqSDB0T0d4enlyMUZDU2xzVTFVZ0tyQmI2MSs4M2FqSVVRR2JBNm9Bdz09Cg=="
+  }
 }
