@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.10.2",
-    "installer":  "AutoRASM_Setup_2026.12.10.2.exe",
-    "sha256":  "3f9a08275eed5f83b1dade3f62af224b856bf4aed10015ba1f94e4be2f343f00",
-    "size":  46893942,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.10.2/AutoRASM_Setup_2026.12.10.2.exe",
+    "version":  "2026.12.10.3",
+    "installer":  "AutoRASM_Setup_2026.12.10.3.exe",
+    "sha256":  "e310fe12324d92a6b6b5854fb646c5d5665d76e3a4e4a4708110e9056c51997b",
+    "size":  46885146,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.10.3/AutoRASM_Setup_2026.12.10.3.exe",
     "notes":  ""
 }
