@@ -1,15 +1,11 @@
 {
-    "version":  "1.2.16",
-    "notes":  "New device: MQTT Broker V3. Bluetooth page: set it up in setup mode - network (Ethernet or Wi-Fi, Wi-Fi scan), broker port/login/max clients, bridge to a remote broker, device name, time zone, Leave setup mode. Network list: found by the scan, tagged BROKER, read-only Info. Firmware page: OTA of the broker (waits out its 2-minute trial).",
-    "pub_date":  "2026-12-09T07:37:50Z",
+    "version":  "1.2.17",
+    "notes":  "MQTT Broker: a Settings tab like the other devices (network, broker login, bridge, project ID, device name, time zone; saving restarts the broker; not during its 2-minute update trial). Info shows plain lines instead of raw data, no master ID in its name, and no false Unstable warning.",
+    "pub_date":  "2026-12-11T14:50:03Z",
     "platforms":  {
-                      "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODlFbC9BMnJDaUM0R2tpYURYK2tJVXdZbm5WSkc2SmxiK0UwUWtaOHYyR1dWL1lCSnM0UWtKT2pFQjVETzRCN1VpQWtDOWY2WGZ2WWNUT2dDUVdmWWdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxODQ2CWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjE2X3g2NC1zZXR1cC5leGUKaUZFVTZLc0tPMjVaR2hyUnhIUytKRmFJUlFNbi9tRERmVlJJK2pzaEJTMXVBSDYvNEwydnVwQ0dVbUV5WFp3UnBvQVE5QnExeUJyOTVxRHZZMHY2Qnc9PQo=",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.16/HSI-Device-Configurator_1.2.16_windows.exe"
-                                         },
                       "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODlUV1NjNUhnVFVxMUgrNGhVeGJGVFk5b1NtQld5VWhCdU1QRGMxeXpNeWo0bW5SYm9qODBxanRVMFU2cmJINVVXZC95aUgwbHNSWDJXUWVBcjhKYXd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxODU4CWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjE2LWFybTY0LXJlbGVhc2UuYXBrCkJiUXBkdjczcDN2cnJCR3NtNjdNemRmRTVpaWRpNWxwYlBna1lvYnl2U1MrQ1diUWxldFF2bFJIemVNdlVCLzhmT0x2TmtzWEV5UTkxOTNTNmIvUURnPT0K",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.16/HSI-Device-Configurator_1.2.16_android.apk"
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODJQMkJPcUJaL1QxbW1jNGdsOXdjL215MVBLckxaVEQvVW1NdDVYMFRsNWMxWC9rZTF4NS9pRnRzWWdZaVRNcmFhbnFvWkhaSGpqRFQzUmhENmJwbXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwNTkxCWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjE3LWFybTY0LXJlbGVhc2UuYXBrCk8xUkpaSWpQT1ovTm13L0xNYTdoUnZ3TzdYTWpyOWN1L1F4WHUzTHBCYUJtaVNJZTFCZlVGYlVWNkdCT1dWd1BWWEtVOTlEY2hTNnNpZnN4QWs3d0FRPT0K",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.17/HSI-Device-Configurator_1.2.17_android.apk"
                                           }
                   }
 }
