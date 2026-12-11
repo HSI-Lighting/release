@@ -1,11 +1,15 @@
 {
     "version":  "1.2.17",
     "notes":  "MQTT Broker: a Settings tab like the other devices (network, broker login, bridge, project ID, device name, time zone; saving restarts the broker; not during its 2-minute update trial). Info shows plain lines instead of raw data, no master ID in its name, and no false Unstable warning.",
-    "pub_date":  "2026-12-11T14:50:03Z",
+    "pub_date":  "2026-12-11T14:58:18Z",
     "platforms":  {
                       "android-aarch64":  {
                                               "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODJQMkJPcUJaL1QxbW1jNGdsOXdjL215MVBLckxaVEQvVW1NdDVYMFRsNWMxWC9rZTF4NS9pRnRzWWdZaVRNcmFhbnFvWkhaSGpqRFQzUmhENmJwbXc4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwNTkxCWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjE3LWFybTY0LXJlbGVhc2UuYXBrCk8xUkpaSWpQT1ovTm13L0xNYTdoUnZ3TzdYTWpyOWN1L1F4WHUzTHBCYUJtaVNJZTFCZlVGYlVWNkdCT1dWd1BWWEtVOTlEY2hTNnNpZnN4QWs3d0FRPT0K",
                                               "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.17/HSI-Device-Configurator_1.2.17_android.apk"
-                                          }
+                                          },
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODFFQ1NnejFlMTgzOXVYTldRNXMyb1Y4RXBVNDZocWdQQUk1WU1GNXgxeEdqUTJkVzR6Sk5QR0RtOWlWSE5GR0FRZGF2NFdOaXk0c1dJbEV5WW5oQWdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAxMDkyCWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjE3X3g2NC1zZXR1cC5leGUKRGtEZFBoeVlzelQxelVVa2xicHdZZDk4N2o5ZTFtNzJrZVU0N0tjUUI3RVVtSFVtUzM2MzlDVUhxZnFyMW1XcTVacWJGTkZBeklYKzFyT2pSOGpuQWc9PQo=",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.17/HSI-Device-Configurator_1.2.17_windows.exe"
+                                         }
                   }
 }
