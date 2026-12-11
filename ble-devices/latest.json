@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.11",
-    "notes":  "New device: MQTT Broker V3. Bluetooth page: set it up in setup mode - network (Ethernet or Wi-Fi, Wi-Fi scan), broker port/login/max clients, bridge to a remote broker, device name, time zone, Leave setup mode.",
-    "pub_date":  "2026-12-09T07:38:05Z",
+    "version":  "1.3.12",
+    "notes":  "MQTT Broker screen: kept in step with HSI Device Configurator (no change over Bluetooth).",
+    "pub_date":  "2026-12-11T14:50:36Z",
     "platforms":  {
                       "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODYySnREdk50VWx0M2xGU3M0OHVPcVRwRVhURWtFMW80SHIycXZzUDFkemtLbURVeTFQbTRISVhOamQ2akNJSmtBZGFncmtIdDFmaWVYcXlMbXR2dHdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2ODAxODczCWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy4xMS1hcm02NC1yZWxlYXNlLmFwawpKMFZSVnJzdExNaWV5ak9YL0tSQ0xkVEtqRWVZVFBQbGNRb3hSTWFCTXZkSThudU11YVJhekZlZ0cyVGZKUHlNUVFxOE11UGFJcnRMSHFMR3NmaUFBUT09Cg==",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.11/HSI-BLE-Device-Config_1.3.11_android.apk"
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODk5UkZlcFhET1JHVFUrZUZBVVFVZUxhd0FNUGtLbWU0M3JLVWVZd2h6QnZQeVJvcHNLL252QlpnaktSSWlxVTdpb0VqblZOVHU4cWZYc25TOERVdlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwNjI0CWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy4xMi1hcm02NC1yZWxlYXNlLmFwawpsR2pxNjcxeERRYXJvT01VdTcrOUJDSnhYMXZKQTRaeWQ4MnFkMWVxc1Byc2JJb05HWC9vZ011bTE0UFdIZzh1UDRLNjN5WHhDc1BBSXRxRmdlODBEQT09Cg==",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.12/HSI-BLE-Device-Config_1.3.12_android.apk"
                                           }
                   }
 }
