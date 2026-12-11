@@ -1,20 +1,20 @@
 {
-  "version": "1.0.2",
-  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-  "pub_date": "2026-10-20T09:44:35Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-    }
-  },
-  "firmware": {
-    "version": "2026.12.10.1151",
-    "notes": "Relay 90112 NET V2.1.5",
-    "pub_date": "2026-12-10T11:53:02Z",
-    "entries": 73,
-    "size": 47546666,
-    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.10.1151/firmware-flasher-firmware_2026.12.10.1151.zip",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHlyNDNLaTROcGlDQzBqaHRWWm9NRU9Yd2Q4NXN6bnNlRGdnZEo0YXVTbEhPZFFuTTVpOGh4UGxjOVlBZUpreEZLOU1pWW0vMkM3YzBBbTNaUGV2dWdBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk2OTAzNTYxCWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcAp2Y2Z4Uy9GUlR6YWtzQ2xKZjdqSmFGQmIvTzJWZzlGZDFDd1JwZmNwVDQ3VkVqSDB0T0d4enlyMUZDU2xzVTFVZ0tyQmI2MSs4M2FqSVVRR2JBNm9Bdz09Cg=="
-  }
+    "version":  "1.0.2",
+    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+    "pub_date":  "2026-10-20T09:44:35Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+                                         }
+                  },
+    "firmware":  {
+                     "version":  "2026.12.11.1453",
+                     "notes":  "Firmware library 2026.12.11.1453 (73 firmware)",
+                     "pub_date":  "2026-12-11T14:54:19Z",
+                     "entries":  73,
+                     "size":  47547240,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.11.1453/firmware-flasher-firmware_2026.12.11.1453.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHlpcm1oNjl5VXV1bUUyM01SR0NVU0t4WjY5ZW12N0lRRnRiRUJuekVFbDBQdjBDMWEvZVdrNTB5RW9taGw2NTlCdG9KM3J2VmlxNjgvVGRzaVZkOGdrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwODMyCWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKa3owVlpFVVQrbXJnR0VQUHNBZHg4U0F1U3MvaFBXQ2xHUzczbm1ONVpaTDdvZm9xVjVUSjhtV3pleE9DS3F1YlFXYjh0UWZLeE1pWG5TS1ZNUkl6Q3c9PQo="
+                 }
 }
