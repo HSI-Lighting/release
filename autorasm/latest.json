@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.10.5",
-    "installer":  "AutoRASM_Setup_2026.12.10.5.exe",
-    "sha256":  "63ad914cfae937130b5d17d71217f28fc52f5dc5c55dae442c033e6fb9a0cfff",
-    "size":  46965476,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.10.5/AutoRASM_Setup_2026.12.10.5.exe",
-    "notes":  ""
+    "version":  "2026.12.17.1",
+    "installer":  "AutoRASM_Setup_2026.12.17.1.exe",
+    "sha256":  "83421cae14c0a9ea378ebdc03a32e61ff3288a60ad560ed4a94ebba69d2239cc",
+    "size":  47192260,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.17.1/AutoRASM_Setup_2026.12.17.1.exe",
+    "notes":  "New: nesting tool (Modify \u003e Nesting) - nest parts on sheets, clean up outlines, import DXF parts."
 }
