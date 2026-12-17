@@ -1,11 +1,15 @@
 {
     "version":  "1.2.18",
     "notes":  "DALI: a full scan now fills the Groups table; long-press add to group checks exact group numbers (group 1 no longer matches 11).",
-    "pub_date":  "2026-12-17T07:41:05Z",
+    "pub_date":  "2026-12-17T07:42:09Z",
     "platforms":  {
                       "android-aarch64":  {
                                               "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODBrUEdBelRiOVk3Kzk0UHJ1KytlOHZJVTBjMWJHNkhGK3Bzbkh1UnZyN2paT3ppTGJrRnNjRnFsWmk1dVY5LzJ5TVVlQWw0L1p1L2xPdTNpb3hZWHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkzMjUzCWZpbGU6SFNJLURldmljZS1Db25maWd1cmF0b3ItMS4yLjE4LWFybTY0LXJlbGVhc2UuYXBrCnYvd0wrOEE0c3FEQjFFRGRWcFdlSmt4NVhHNjNpdWNzTm1yZFdXM25QYTdUZlRROGhRajJjSzAxWnBuT3JncnJmTlBsdzRzNGlSV3h1VC9WTmR5RkN3PT0K",
                                               "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.18/HSI-Device-Configurator_1.2.18_android.apk"
-                                          }
+                                          },
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOCtOL0s1ZGhUUWhaZG9PMFRaeUQ0dFhsMDhrdDZMN1Y5V1RtaWxiY1dKMy9yTGN2c05rZTZQTlhFckhyQXlUYklVcnh4WklYakZQbkpSaDhhZnIvZ2c4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkzMzIzCWZpbGU6SFNJIERldmljZSBDb25maWd1cmF0b3JfMS4yLjE4X3g2NC1zZXR1cC5leGUKTFJGN0E5WUVUOE9KZmNtTWhRZFdIbGhWUU96ZlpmUkZrcnYrSE1xRHBiMGVzMk5pTEVRekF2enlzbkhLU3hIT01JMnhyellreHVNdlM4TVZRdTR0RFE9PQo=",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/installer-assist-v1.2.18/HSI-Device-Configurator_1.2.18_windows.exe"
+                                         }
                   }
 }
