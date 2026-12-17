@@ -1,11 +1,11 @@
 {
-    "version":  "1.3.12",
-    "notes":  "MQTT Broker screen: kept in step with HSI Device Configurator (no change over Bluetooth).",
-    "pub_date":  "2026-12-11T14:50:36Z",
+    "version":  "1.3.13",
+    "notes":  "DALI: a full scan now fills the Groups table; long-press add to group checks exact group numbers (group 1 no longer matches 11).",
+    "pub_date":  "2026-12-17T07:41:18Z",
     "platforms":  {
                       "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODk5UkZlcFhET1JHVFUrZUZBVVFVZUxhd0FNUGtLbWU0M3JLVWVZd2h6QnZQeVJvcHNLL252QlpnaktSSWlxVTdpb0VqblZOVHU4cWZYc25TOERVdlE0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3MDAwNjI0CWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy4xMi1hcm02NC1yZWxlYXNlLmFwawpsR2pxNjcxeERRYXJvT01VdTcrOUJDSnhYMXZKQTRaeWQ4MnFkMWVxc1Byc2JJb05HWC9vZ011bTE0UFdIZzh1UDRLNjN5WHhDc1BBSXRxRmdlODBEQT09Cg==",
-                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.12/HSI-BLE-Device-Config_1.3.12_android.apk"
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHlHUnh5WEpWK2FqMS9HZ1I4eVpReFFCOTFnMk9WTWhLeFMrQmhOM3I3TnV2QlBTMXNJamszaVEyT0N1d2UwMzRNYjNjREJTMWN4Nk5JaFJIN0xyL0FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDkzMjY5CWZpbGU6SFNJLUJMRS1EZXZpY2UtQ29uZmlnLTEuMy4xMy1hcm02NC1yZWxlYXNlLmFwawpEdjUyUlFVd2EzZFdIS0hMZU5ubUVqTnhYZDVoYzhjNnhwZXA5cktFblMxWURlcEhrcmNZQlBwZmZiRXk0ckEvKzZZaDZOZEJHcjRKTlNjdEpCa0JBZz09Cg==",
+                                              "url":  "https://github.com/HSI-Lighting/release/releases/download/ble-devices-v1.3.13/HSI-BLE-Device-Config_1.3.13_android.apk"
                                           }
                   }
 }
