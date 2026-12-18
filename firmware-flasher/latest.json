@@ -9,12 +9,12 @@
                                          }
                   },
     "firmware":  {
-                     "version":  "2026.12.18.1049",
-                     "notes":  "Firmware library 2026.12.18.1049 (70 firmware)",
-                     "pub_date":  "2026-12-18T10:49:56Z",
-                     "entries":  70,
-                     "size":  46398648,
-                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.18.1049/firmware-flasher-firmware_2026.12.18.1049.zip",
-                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODgrNWhRTld0eGNxT2o4MTZ3d1ZSRm4vMjdYY0JXZG5rd2JpYVpoSEd6NFhjYVNFZFhaTjZVcmxEV1NqNGwzMEwrYWJ4eG5WeE8rbllRRFZ3d3F1dWcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTkwOTY3CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKSkVnVitOM2RLclRyM1ArcTVmOG5DWm1VS01weFNhWXRqRHkyY1QwNnZFOTBrV1Y3Y0VHMEZMdXY3UkVaL010SGRlRmhSb08wdXEzZVBuRUNqUGRHQUE9PQo="
+                     "version":  "2026.12.18.1052",
+                     "notes":  "Firmware library 2026.12.18.1052 (58 firmware)",
+                     "pub_date":  "2026-12-18T10:53:05Z",
+                     "entries":  58,
+                     "size":  39706706,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.18.1052/firmware-flasher-firmware_2026.12.18.1052.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODNUR0FXblQybUFsR2FLL3NmZTBzTEh3eG8xSk1YQkV2MDgyTzA0NlpBSEpIRm1mWUpYZDQ2ZnJ6a2xoQXNDRXhWSTB5RGpxTjIzazI4SU9mTkhjbXdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTkxMTY3CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKQVlVYjdsNkFoMS9hQTduMHVwVm1heCtTYzFkUTlPMnBSRCtMMVdGWWFyVktlTjRWdGVEK1M3ZXdpRzNrQnZNZjkyc0JIN0syYUlwaTc3ajRmR1BCQ3c9PQo="
                  }
 }
