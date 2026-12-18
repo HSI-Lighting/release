@@ -66,7 +66,7 @@ here by its exact entry name. Prefer a `[HSI BUILDS]` entry for anything new.
 | 90111-Morteza COM 2026-08-03 | 90111 original firmware, COM |
 | 90111-Morteza LCD 2026-08-03 | 90111 original firmware, LCD |
 | 90111-Morteza DALI 2026-08-03 | 90111 original firmware, DALI micro |
-| 90111 DALI V2.4.3 | 90111 DALI micro (REBUILD2 2.4.2, micro code 2.4.3; the micros take no OTA) |
+| 90111 DALI V2.4.4 | 90111 DALI micro (REBUILD2 db80065, micro 2.4.4 = 2.4.3 code with the version bumped; the micros take no OTA) |
 | alireza_X0103 build_01 12-Aug-2026 COM | X0103 original firmware, COM |
 | alireza_X0103 build_01 12-Aug-2026 LCD | X0103 original firmware, LCD |
 | alireza_X0103 build_01 12-Aug-2026 DALI | X0103 original firmware, DALI |
