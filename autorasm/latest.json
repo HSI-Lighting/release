@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.17.1",
-    "installer":  "AutoRASM_Setup_2026.12.17.1.exe",
-    "sha256":  "83421cae14c0a9ea378ebdc03a32e61ff3288a60ad560ed4a94ebba69d2239cc",
-    "size":  47192260,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.17.1/AutoRASM_Setup_2026.12.17.1.exe",
-    "notes":  "New: nesting tool (Modify \u003e Nesting) - nest parts on sheets, clean up outlines, import DXF parts."
+    "version":  "2026.12.18.1",
+    "installer":  "AutoRASM_Setup_2026.12.18.1.exe",
+    "sha256":  "0d6ea7602ddd3eb4d3aa59e12b82c84d74bdd55c40c7b2494f0ccc63cd7ab73f",
+    "size":  47348821,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.18.1/AutoRASM_Setup_2026.12.18.1.exe",
+    "notes":  "New: Light count (Modify \u003e Light count) - pick or draw an area; it finds the lights, also inside blocks, puts a LIGHT COUNT table on the drawing, links each light to a catalogue product and counts it into the quotation. Fixed: selecting or deselecting no longer makes the drawing disappear and reappear in GPU mode; layout tabs pan and zoom smoothly in GPU mode; BEDIT opens the Edit Block Definition window."
 }
