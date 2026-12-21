@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.19.1",
-    "installer":  "AutoRASM_Setup_2026.12.19.1.exe",
-    "sha256":  "41b056bab704b01206da7acdf3a80d07d2993e3656b85c1f83a25dfc0afdee55",
-    "size":  47347845,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.19.1/AutoRASM_Setup_2026.12.19.1.exe",
-    "notes":  "Changed: double-clicking a block that holds other blocks (or BEDIT / REFEDIT with it selected) shows only that block and the blocks inside it as a tree, to choose the level to edit; a block with no blocks inside opens straight in the Block Editor. Fixed: the Block Editor no longer opens a block drawn far from its base point as a tiny speck; it frames the block as ZOOM Extents does."
+    "version":  "2026.12.21.1",
+    "installer":  "AutoRASM_Setup_2026.12.21.1.exe",
+    "sha256":  "b022ee4372a164c5008dadc3906d0037d15c408a9b7003c2856848bc75364238",
+    "size":  47777064,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.21.1/AutoRASM_Setup_2026.12.21.1.exe",
+    "notes":  "New: Template Settings (new template empty or as a copy, Rename / Delete, Add to template from dialogs and the Inspector, sizes follow the drawing unit); Light Product inspector editing; track / magnetic rail connectors; LASERHOLEOFFSET and HOLES_55; back-panel shop drawing (Tools \u003e Scripts \u003e backpanel, or type BACKPANEL / BKP) with sharp corners, small curves and Y / T junctions. Light Count: finds lights drawn without blocks or legends, tells sprinklers apart, lists profile and cove lights piece by piece by length, and gives every shape its size (SIZE column in the table). Snapping works like AutoCAD (square aperture, AutoCAD markers, hidden block parts never snap, Pickbox window); Divide markers can keep one size on screen when zooming (a setting) and are picked by the size you see. Fixed: a Python script stays in the drawing it started in; zoomed-out MTEXT bars; SCALE Reference third click; heavy pens on arcs and circles; Esc ends more commands; fillet click sides."
 }
