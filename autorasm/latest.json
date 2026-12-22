@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.22.2",
-    "installer":  "AutoRASM_Setup_2026.12.22.2.exe",
-    "sha256":  "f0f160fcb8cea73ef3a5ad99c3e2731499bd9bf9af67535410ae5012edf8548a",
-    "size":  52834845,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.22.2/AutoRASM_Setup_2026.12.22.2.exe",
-    "notes":  "Back panel and every other Python script now run on any PC: the installer carries the Python it needs, so no Python has to be installed and another Python version on the PC does not matter. Before this, AutoRASM closed without a message. Also new: APPLOAD for .lsp / .scr / .py, tracking lines with typed distances, circle centre snap as in AutoCAD, LENGTHEN, grouping of identical parts and micro-joints in nesting."
+    "version":  "2026.12.22.3",
+    "installer":  "AutoRASM_Setup_2026.12.22.3.exe",
+    "sha256":  "3d90d672f8c2463b58f65fd897557554cdfd26b965bfeb5df43b1f1838d14531",
+    "size":  52824277,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.22.3/AutoRASM_Setup_2026.12.22.3.exe",
+    "notes":  "Prepares AutoRASM for the new release numbers: the next release is 4.0.1, and only this version (or a later one) can update to it. Nothing else changes from 2026.12.22.2."
 }
