@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.129",
-    "notes":  "Pagify 0.1.129",
-    "pub_date":  "2026-12-18T12:36:13Z",
+    "version":  "0.1.130",
+    "notes":  "Pagify 0.1.130",
+    "pub_date":  "2026-12-22T11:47:13Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYnpjNXJrY2dZczFwNFAzMjR6WmxRYWdDTTJ3bGZKVU1JWCtVOTR2VElBc0I4dDRqUElNWHNFbWFPblpWN1JXV2UxWWZyeFFLZHV0Q2dyTFBYS25DS0RwRUFGc2tJTFFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NTk3MzQ2CWZpbGU6cGFnaWZ5XzAuMS4xMjlfd2luZG93cy56aXAKdFd6UktCUUdrbGRlSjNOWVNsakd3YnU2ZzYyN2NxV1dET1l4ME5jWXRBM2hiQ0d3QlBlQUtEMFlpRGZQdnY4ZzJlY2NyazRtNWNSR3ByN3BvNGNjQmc9PQo=",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/pagify-v0.1.129/pagify_0.1.129_windows.zip"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSYnpjNXJrY2dZczhrV1dsMUdlczFoaE1xZTViMWpIdVd5a1U0WE9hVDNsNFRKbGpFZDF1TFVZcmVqVnhaMzhTYkY5c3Ewa0xQdHp2QzhoRXFIWGljNEtuM204cWcxYmdjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTM5OTk0CWZpbGU6cGFnaWZ5XzAuMS4xMzBfd2luZG93cy56aXAKTjcwankzcjBQNzNYMzE1bE1LZFhZU09oaUpHOG92MS9pZ3hCUHp6ZFp4cmNKMHZzdnBJSnJSZUY3QW1iNG1WNFZBaXVCWXhDdWU5U2dIQlM3aEJkQnc9PQo=",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/pagify-v0.1.130/pagify_0.1.130_windows.zip"
                                          }
                   }
 }
