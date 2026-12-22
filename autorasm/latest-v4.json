@@ -1,0 +1,8 @@
+{
+    "version":  "2026.12.22.3",
+    "installer":  "AutoRASM_Setup_2026.12.22.3.exe",
+    "sha256":  "3d90d672f8c2463b58f65fd897557554cdfd26b965bfeb5df43b1f1838d14531",
+    "size":  52824277,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.22.3/AutoRASM_Setup_2026.12.22.3.exe",
+    "notes":  "Prepares AutoRASM for the new release numbers: the next release is 4.0.1, and only this version (or a later one) can update to it. Nothing else changes from 2026.12.22.2."
+}
