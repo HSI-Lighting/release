@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.21.2",
-    "installer":  "AutoRASM_Setup_2026.12.21.2.exe",
-    "sha256":  "d97b7e527ed7c0086be042d5403af4f4ee7e579b99ff25dbeb3179a72ff7f6af",
-    "size":  47808106,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.21.2/AutoRASM_Setup_2026.12.21.2.exe",
-    "notes":  "Smoother zooming on heavy drawings: the last 6 zoom levels are kept like AutoCAD (zooming back to one shows it at once), and the drawing is not rebuilt while you are still zooming or panning."
+    "version":  "2026.12.22.1",
+    "installer":  "AutoRASM_Setup_2026.12.22.1.exe",
+    "sha256":  "80507f484dad8aad30fbf6856f42c63b7500febe674559acd63e2602dc37b710",
+    "size":  47821360,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.22.1/AutoRASM_Setup_2026.12.22.1.exe",
+    "notes":  "Smooth panning on drawings with very large blocks: a big block is built once and drawn at every place it is inserted, like AutoCAD, so panning across a second copy of it no longer stalls."
 }
