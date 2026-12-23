@@ -1,8 +1,8 @@
 {
-    "version":  "2026.12.22.3",
-    "installer":  "AutoRASM_Setup_2026.12.22.3.exe",
-    "sha256":  "3d90d672f8c2463b58f65fd897557554cdfd26b965bfeb5df43b1f1838d14531",
-    "size":  52824277,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v2026.12.22.3/AutoRASM_Setup_2026.12.22.3.exe",
-    "notes":  "Prepares AutoRASM for the new release numbers: the next release is 4.0.1, and only this version (or a later one) can update to it. Nothing else changes from 2026.12.22.2."
+    "version":  "4.0.1",
+    "installer":  "AutoRASM_Setup_4.0.1.exe",
+    "sha256":  "f67134a6a51000ac038d9f441f3ee599eabe91db29f47fc2645421bbd5eb1027",
+    "size":  52912760,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.1/AutoRASM_Setup_4.0.1.exe",
+    "notes":  "Nesting: a new layout with identical parts together and better filled sheets; scrolling in the preview zooms at the mouse. New Open and Save window, and a loading bar while a big drawing opens. The open question can be set to never ask again. Snap labels no longer cover the measurements at the cursor. GPU gradients and bold text look right. EXPLODE (X) works on layout sheets. Area, perimeter and REVERSE count the arcs of a polyline."
 }
