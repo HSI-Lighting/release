@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.1",
-    "installer":  "AutoRASM_Setup_4.0.1.exe",
-    "sha256":  "f67134a6a51000ac038d9f441f3ee599eabe91db29f47fc2645421bbd5eb1027",
-    "size":  52912760,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.1/AutoRASM_Setup_4.0.1.exe",
-    "notes":  "Nesting: a new layout with identical parts together and better filled sheets; scrolling in the preview zooms at the mouse. New Open and Save window, and a loading bar while a big drawing opens. The open question can be set to never ask again. Snap labels no longer cover the measurements at the cursor. GPU gradients and bold text look right. EXPLODE (X) works on layout sheets. Area, perimeter and REVERSE count the arcs of a polyline."
+    "version":  "4.0.2",
+    "installer":  "AutoRASM_Setup_4.0.2.exe",
+    "sha256":  "dee494048acda37a8895f943955236bf275fa524e469d79491b2477890a6b2a7",
+    "size":  53137392,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.2/AutoRASM_Setup_4.0.2.exe",
+    "notes":  "Dimensions pick the line or arc under the cursor, and angles stay right when AutoCAD opens the file. The mouse wheel zooms as in AutoCAD, with a sensitivity slider in Settings. Commands use what you selected first. Copy, move, rotate and paste previews follow the mouse smoothly. New micro joints in nesting. OVERKILL and PURGE have windows and clean up more. Locked layers stay untouched. Pasting keeps colours. Faster layout sheets, line weights on screen, a new status bar and Shortcuts page. A failed save no longer damages the file on disk."
 }
