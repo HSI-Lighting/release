@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.2",
-    "installer":  "AutoRASM_Setup_4.0.2.exe",
-    "sha256":  "dee494048acda37a8895f943955236bf275fa524e469d79491b2477890a6b2a7",
-    "size":  53137392,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.2/AutoRASM_Setup_4.0.2.exe",
-    "notes":  "Dimensions pick the line or arc under the cursor, and angles stay right when AutoCAD opens the file. The mouse wheel zooms as in AutoCAD, with a sensitivity slider in Settings. Commands use what you selected first. Copy, move, rotate and paste previews follow the mouse smoothly. New micro joints in nesting. OVERKILL and PURGE have windows and clean up more. Locked layers stay untouched. Pasting keeps colours. Faster layout sheets, line weights on screen, a new status bar and Shortcuts page. A failed save no longer damages the file on disk."
+    "version":  "4.0.3",
+    "installer":  "AutoRASM_Setup_4.0.3.exe",
+    "sha256":  "e0be787247e39e1108e5c658ae7913d763d7bc169ba092de03351a0623bd2120",
+    "size":  53147746,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.3/AutoRASM_Setup_4.0.3.exe",
+    "notes":  "Copying a hatch now works: the copy gets its own outline and lands where you put it, also with ROTATE, SCALE, MIRROR, ARRAY and on layout sheets. EXPLODE turns a pattern hatch into lines and dots. Solid and gradient fills stay hatches, as in AutoCAD."
 }
