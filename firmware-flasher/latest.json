@@ -1,20 +1,20 @@
 {
-  "version": "1.0.2",
-  "notes": "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-  "pub_date": "2026-10-20T09:44:35Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-      "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
-    }
-  },
-  "firmware": {
-    "version": "2026.12.23.1117",
-    "notes": "RELAY90112 NET V2.1.6: MQTT username/client id trimmed, auto client id follows project/master, new canceltimer command",
-    "pub_date": "2026-12-23T11:18:55Z",
-    "entries": 58,
-    "size": 39713590,
-    "url": "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.23.1117/firmware-flasher-firmware_2026.12.23.1117.zip",
-    "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHkzTjBJTEd2TUJncDJFd0pJVG5iLzRNVnF1bm5RNUI3RUp6aHVIWmYxOW8wWDh6dVYyS3JnTVBVZTF2NWhmNjh4dGpOVTJFOUN4ckcrOHovMXdBdnd3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDI0Njk2CWZpbGU6ZmlybXdhcmUtYnVuZGxlLnppcAovT0lxam5sczBIZFpCMjg1NDQva1A0L3Y2UXJDanNZTEYrejFZTmt2ZllwZWZqcFZtNVpOSUNjMzJNbC96LytDc3k5Q0g0b0k3TjZDNUNXSUNFUGdCUT09Cg=="
-  }
+    "version":  "1.0.2",
+    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
+    "pub_date":  "2026-10-20T09:44:35Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+                                         }
+                  },
+    "firmware":  {
+                     "version":  "2026.12.25.658",
+                     "notes":  "MQTT Broker V3 1.2.1: retained messages load faster, saving no longer stalls the network, RAM leak fixed, default 12 clients",
+                     "pub_date":  "2026-12-25T06:59:32Z",
+                     "entries":  59,
+                     "size":  41193264,
+                     "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-firmware-2026.12.25.658/firmware-flasher-firmware_2026.12.25.658.zip",
+                     "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODJtbllpUTdYd1VYdjEybmc1Szg0UlFkMHZCME9ZN0RITkZKOHF2MzVhZTI2aWtmZ05FemdqWTFkQmtxZERHOGJ3MnVxaUFYRDlhWkY5K0NUSlVnM0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTgxOTA5CWZpbGU6aHNpLWZpcm13YXJlLWJ1bmRsZS56aXAKMUt0eVl6aTdlcEJvTnNwZHRjYW5sZ2t2M243WTRkU2dLbFgxZC9pc1lrU1JCZ2d3NmovYStOcS9RQ3pvaHc2WHpNRXRYczJYa0xIemFQQkdTTnBHRGc9PQo="
+                 }
 }
