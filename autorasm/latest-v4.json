@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.4",
-    "installer":  "AutoRASM_Setup_4.0.4.exe",
-    "sha256":  "afd49bc7db0e264e0b0b2345b0b4ccdee6be834d50b141f29805b87af52d432d",
-    "size":  53535374,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.4/AutoRASM_Setup_4.0.4.exe",
-    "notes":  "Printing: a full Plot window for layouts, PUBLISH, page setups and more papers, with a fast preview, a loading bar and Cancel. Dimension styles as in AutoCAD: DIMSTYLE with seven tabs, more arrowheads, QDIM, DIMBASELINE, DIMCONTINUE and more. Curves, dashes and round hatches stay smooth at any zoom, and you can zoom much further in and out. Rectangle, circle and polygon take their size from your clicks; DWGMODE brings the old way back. DIVIDE, MEASURE and path ARRAY follow the arcs of a polyline. The Open window shows a preview of drawings, and saving a DWG stores a fresh one. The + button for layouts stays visible when there are many tabs."
+    "version":  "4.0.5",
+    "installer":  "AutoRASM_Setup_4.0.5.exe",
+    "sha256":  "fa6ba673b7067603d7824b02917c7f67075c07d0fea98619d2fd9f1e7884bd71",
+    "size":  53634689,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.5/AutoRASM_Setup_4.0.5.exe",
+    "notes":  "New: AUTOWIRE (Modify, Lighting, Autowire) finds the lights in an area you pick, wires them in DALI lines to the LCP by a short path, with coves, tracks and phase dimming, and draws the sheets with title block and schematic. You set how many lights go on a line. Lights drawn as bars may be listed under Other shapes that repeat here, left out: set them to DALI there to wire them. Pan and zoom stay smooth with a big block selected. Paper space is much faster on sheets with several viewports, many hatches or Print colors on. Light Count searches faster on big drawings."
 }
