@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.5",
-    "installer":  "AutoRASM_Setup_4.0.5.exe",
-    "sha256":  "fa6ba673b7067603d7824b02917c7f67075c07d0fea98619d2fd9f1e7884bd71",
-    "size":  53634689,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.5/AutoRASM_Setup_4.0.5.exe",
-    "notes":  "New: AUTOWIRE (Modify, Lighting, Autowire) finds the lights in an area you pick, wires them in DALI lines to the LCP by a short path, with coves, tracks and phase dimming, and draws the sheets with title block and schematic. You set how many lights go on a line. Lights drawn as bars may be listed under Other shapes that repeat here, left out: set them to DALI there to wire them. Pan and zoom stay smooth with a big block selected. Paper space is much faster on sheets with several viewports, many hatches or Print colors on. Light Count searches faster on big drawings."
+    "version":  "4.0.6",
+    "installer":  "AutoRASM_Setup_4.0.6.exe",
+    "sha256":  "198533d7087ecdd68be3ab4e1305d5026415b4da6129fc3e26195ea440c982e6",
+    "size":  53687589,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.6/AutoRASM_Setup_4.0.6.exe",
+    "notes":  "Closing a big drawing without saving is immediate, and the timed autosave no longer pauses the window. Backspace and Delete in the text editor remove only letters, never the text object. Paste (Ctrl+V) is held by the lower left corner of what you copied, a paste point can be typed, and COPYBASE asks for its base point. Printing with object lineweights off gives the thinnest line, as AutoCAD does. Spline-fit polylines show only their curve, and grass hatches are right far from the origin. AUTOWIRE: linear lights are wired, you can split the lines by areas you select, a project can have several LCPs, each with its own schematic sheet, button and touch panels are set on each line, and each line is labelled on the plan."
 }
