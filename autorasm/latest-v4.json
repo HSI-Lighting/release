@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.6",
-    "installer":  "AutoRASM_Setup_4.0.6.exe",
-    "sha256":  "198533d7087ecdd68be3ab4e1305d5026415b4da6129fc3e26195ea440c982e6",
-    "size":  53687589,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.6/AutoRASM_Setup_4.0.6.exe",
-    "notes":  "Closing a big drawing without saving is immediate, and the timed autosave no longer pauses the window. Backspace and Delete in the text editor remove only letters, never the text object. Paste (Ctrl+V) is held by the lower left corner of what you copied, a paste point can be typed, and COPYBASE asks for its base point. Printing with object lineweights off gives the thinnest line, as AutoCAD does. Spline-fit polylines show only their curve, and grass hatches are right far from the origin. AUTOWIRE: linear lights are wired, you can split the lines by areas you select, a project can have several LCPs, each with its own schematic sheet, button and touch panels are set on each line, and each line is labelled on the plan."
+    "version":  "4.0.7",
+    "installer":  "AutoRASM_Setup_4.0.7.exe",
+    "sha256":  "020c7a4cab53a56de528ec84772fd78a36094a3e31c7fc22d878c0552cf851c7",
+    "size":  56009647,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.7/AutoRASM_Setup_4.0.7.exe",
+    "notes":  "Hatch transparency: set it for a new or selected hatch or for a whole layer, see it in the preview and while the hatch is selected, and keep it in DWG and DXF. To print it, tick Transparency in the Plot window. IMPORT opens one window for pictures, PDF, DWG and DXF. A PDF page comes in as real lines and text or as one color picture, with a choice of page and scale. When you paste or attach a picture you choose whether it is stored in the drawing or kept as a separate file. Leaders: the text and the end of its line move together, and the mouse takes the nearest blue square on every object. AUTOWIRE: with several LCPs the CAT6A cable from one to the next is drawn, and each label is one leader that goes round the rooms where it can."
 }
