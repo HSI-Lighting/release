@@ -20,7 +20,7 @@ library while they differ.
   library for. The apps find only entries in this form. A hand-written entry with other notes is invisible to OTA.
 - **Product id** = the 16-bit id in the image's 32-byte `HSI-OTA1` trailer (vendor `0x2269`). The device reports it as
   `productId` in `/api/status` `identity`, and refuses an image stamped for another product. A new product takes the next free id in
-  its family: Wall Display `0x01xx`, Wireless Knob `0x02xx`, gateways `0x03xx`, WallkeyCore `0x04xx`. Never reuse an id. Never give two
+  its family: Wall Display `0x01xx`, Wireless Knob `0x02xx`, gateways `0x03xx`, WallkeyCore `0x04xx`, servers and site controllers `0x05xx` (Linux boxes that run the broker, backend, console and router for a site; never an ESP device). Never reuse an id. Never give two
   products one id: the Modbus Gateway Eth+WiFi 2.2.0-2.2.1 used the X0103's `0x0303` and the apps took it for a DALI master; the
   HSI DALI-LOGGER 0.1 did the same until it got `0x0309` (2026-11-12).
 - **hardwareRev** = what the device reports as `identity.hardwareRev` (`/api/status`; over BLE, the setup document). The apps pick the
@@ -52,6 +52,7 @@ library while they differ.
 | RELAY90112 | net | 0x030B | - | 90112-V2000 | HSI Relay 90112 (Relaybox V2000): 4 relays, Ethernet (ENC28J60) or Wi-Fi, ESP32-S3, one chip (OTA role net) | Relay-MQTT---90112, branch feature/Rust-MQTT-Client (Rust MQTT client; feature/ble-setup = same code on AsyncMqttClient) |
 | MQTTBROKER | net | 0x030C | - | MQTT-BROKER-V3 | HSI ESP MQTT Broker V3 board (ESP32-S3-WROOM-1 N16R8 + W5500 Ethernet, Wi-Fi, BLE setup), one chip (OTA role net) | MQTT_Broker_ESP |
 | WallkeyCore | main | 0x0401 | 4 | WALLKEY (variant = panel model) | WallkeyCore keypads M9.8B, X9.6B, M15.D2.4B, M15.D1.4B | HSI-WallkeyCore |
+| EDGEK1 | main | 0x0501 | - | EDGE-K1MINI | HSI Edge Server, KickPi K1 Mini (RK3568, 4+32 GB): broker, backend, console and router in one Linux box; one image (OTA role 0, main) | HSI-Edge-Server |
 | X20 | main | - | - | X20-ESP12 | X20 8-button panel (ESP8266) | X20 |
 | BLEGW | dali | - | - | (BLE: version string ble_GATEWAY_v...) | BLE DALI 3-line Gateway (DALI Admin BLE gateway OTA) | DALI-BLE-Master |
 
