@@ -28,6 +28,23 @@ library while they differ.
 - **Legacy code** = an older id still accepted while units in the field move to the new one.
 - `-` = none. A builds name with product id `-` is published without a product check.
 
+## Product id families
+
+| Family | Range | Used today | Meaning |
+|---|---|---|---|
+| Wall Display | `0x01xx` | 0x0101 - 0x0105 | wall displays and their knob fronts |
+| Wireless Knob | `0x02xx` | 0x0201 - 0x0202 | wireless knobs |
+| Gateways | `0x03xx` | 0x0301 - 0x030C | DALI masters, KNX, Modbus, DMX, relay, logger, ESP MQTT broker board |
+| WallkeyCore | `0x04xx` | 0x0401 | keypads |
+| Servers and site controllers | `0x05xx` | 0x0501 (0x0502 reserved) | Linux boxes that run the broker, backend, console and router for a site; never an ESP device |
+
+Reserved in the servers family (owner, 2026-12-28):
+
+| Builds name | Board | Product id | Product |
+|---|---|---|---|
+| EDGEK1 | main (OTA role 0) | 0x0501 | HSI Edge Server, KickPi K1 Mini (RK3568, 4+32 GB) |
+| reserved | | 0x0502 | the next edge server hardware (another board or memory size) |
+
 ## Products
 
 | Builds name | Boards | Product id | Legacy | hardwareRev | Product | Firmware repo |
