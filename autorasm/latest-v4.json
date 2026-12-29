@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.9",
-    "installer":  "AutoRASM_Setup_4.0.9.exe",
-    "sha256":  "c01832a410df692e1f7045ad4a3333486e996bb29d7a9f08842bd5df378288b1",
-    "size":  56038606,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.9/AutoRASM_Setup_4.0.9.exe",
-    "notes":  "Copying and moving show the distance and angle from the base point, also with Ortho or Polar on and on layout sheets. Rest on the base point again and move straight across to lock to that line, then type an exact distance. Pictures copied in a drawing show in AutoCAD again. If a drawing saved earlier is missing its pictures in AutoCAD, open and save it here to repair it. The top of the window shows only the version number."
+    "version":  "4.0.10",
+    "installer":  "AutoRASM_Setup_4.0.10.exe",
+    "sha256":  "60551aa770df684d11b1d3951f2428764447f8124c551120e48de657f3abe777",
+    "size":  56350240,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.10/AutoRASM_Setup_4.0.10.exe",
+    "notes":  "New: AUTODIM, DIMIN and DIMOUT dimension walls and openings automatically. WL turns single room lines into double wall lines. Dimensions can be trimmed and extended, and their number can be dragged. In OFFSET, hold Shift to take the distance from two points. AUTOWIRE draws internet and range extender cables only when there is a touch panel. What works differently: TRIM cuts on the first click. A second drag adds to the selection instead of replacing it. Shift + click or Shift + drag takes objects out, and Esc or a click on empty space clears the selection. Dimensions draw and print on top of everything else. Back-panel pieces are 1 mm shorter at each end and carry fewer numbers. Known issues: with a dimension style that keeps numbers horizontal, such as STANDARD, the number on a vertical inside dimension can touch its line. Door blocks are not included yet. A door made from your own drawing becomes an ordinary block after saving as DWG and opening again, and no longer follows its wall. Saving as RSM keeps it. Walls drawn with the WALL command are not kept in a DWG file, also in earlier versions: save drawings with such walls as RSM until the next update. Some drawings show filled triangles too large, and embedded Excel tables look coarse."
 }
