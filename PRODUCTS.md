@@ -69,7 +69,7 @@ Reserved in the servers family (owner, 2026-12-28):
 | RELAY90112 | net | 0x030B | - | 90112-V2000 | HSI Relay 90112 (Relaybox V2000): 4 relays, Ethernet (ENC28J60) or Wi-Fi, ESP32-S3, one chip (OTA role net) | Relay-MQTT---90112, branch feature/Rust-MQTT-Client (Rust MQTT client; feature/ble-setup = same code on AsyncMqttClient) |
 | MQTTBROKER | net | 0x0503 | 0x030C | MQTT-BROKER-V3 | HSI ESP MQTT Broker V3 board (ESP32-S3-WROOM-1 N16R8 + W5500 Ethernet, Wi-Fi, BLE setup), one chip (OTA role net) | MQTT_Broker_ESP |
 | WallkeyCore | main | 0x0401 | 4 | WALLKEY (variant = panel model) | WallkeyCore keypads M9.8B, X9.6B, M15.D2.4B, M15.D1.4B | HSI-WallkeyCore |
-| EDGEK1 | main | 0x0501 | - | EDGE-K1MINI | HSI Edge Server, KickPi K1 Mini (RK3568, 4+32 GB): broker, backend, console and router in one Linux box; one image (OTA role 0, main) | HSI-Edge-Server |
+| EDGEK1 | main | 0x0501 | - | EDGE-K1MINI-ROUTER-SERVER | HSI Edge Server, KickPi K1 Mini (RK3568, 4+32 GB): broker, backend, console and router in one Linux box; one image (OTA role 0, main) | HSI-Edge-Server |
 | X20 | main | - | - | X20-ESP12 | X20 8-button panel (ESP8266) | X20 |
 | BLEGW | dali | - | - | (BLE: version string ble_GATEWAY_v...) | BLE DALI 3-line Gateway (DALI Admin BLE gateway OTA) | DALI-BLE-Master |
 
