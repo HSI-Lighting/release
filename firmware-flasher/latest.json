@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.2",
-    "notes":  "1.0.2: every Morteza (90111) DALI micro flash now also turns brown-out detection on (BODCFG 0xE5, 4.3 V) and checks it - a half-powered micro can no longer lock up after a power cut. Other chips are not touched.",
-    "pub_date":  "2026-10-20T09:44:35Z",
+    "version":  "1.0.3",
+    "notes":  "1.0.3: new Edge Server option - downloads the HSI Edge Server (KickPi K1 Mini) USB kit once per version from its own list and starts its installer to flash the board over USB. The firmware library is unchanged.",
+    "pub_date":  "2026-12-29T12:37:10Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DODIvdWNqSGxDUCs3S01SOEUycFdKbStmQ3d4Y1c3M0NBVkJ5NUFFODJ0Q3IzWW1SNXdXYm1HOUgwTTRHbGd5bUtoc0NCVnRGWjhwcXNmSGljZnBETkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzkyNDg5NDYzCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCk5ENGhQcStraFluNUdpOEFYQzJCNForSGlUN3RWbk5LSFVJRHIvZUExWWpsWWl4MGQveHRUSWFqM0dhZGRVNHV3bGMweU9OM2NoYU1jNDJKYUNzWUFnPT0K",
-                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.2/firmware-flasher_1.0.2_windows.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVRZXA3b2ozUU5DOHh2NWtEZUdkaGRSbDN3SmFvSW0wZ2hBUko5bklmbGY5VFVkNjU3NXhhSXBLaUJySmdhcmRjQnVXMVo0ZlhIOVBqeTFGWjhHMnl2Q1I2MG9GNTBBQnc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTQ3ODIwCWZpbGU6SFNJXzkwMTExX1Byb2dyYW1tZXIuZXhlCldtNTNtaEJvN1hOem1URDEyQk1FQTROUWRTVkZhREtFM25RcnJ1Q2N5MUJhN1p6UXZZMVJNYytLZVhlVnB6VEl0SjAwVmNaNG5uVzR1MGNDSzQyd0RnPT0K",
+                                             "url":  "https://github.com/HSI-Lighting/release/releases/download/firmware-flasher-v1.0.3/firmware-flasher_1.0.3_windows.exe"
                                          }
                   },
     "firmware":  {
