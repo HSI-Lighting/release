@@ -20,7 +20,7 @@ library while they differ.
   library for. The apps find only entries in this form. A hand-written entry with other notes is invisible to OTA.
 - **Product id** = the 16-bit id in the image's 32-byte `HSI-OTA1` trailer (vendor `0x2269`). The device reports it as
   `productId` in `/api/status` `identity`, and refuses an image stamped for another product. A new product takes the next free id in
-  its family: Wall Display `0x01xx`, Wireless Knob `0x02xx`, gateways `0x03xx`, WallkeyCore `0x04xx`, servers and site controllers `0x05xx` (Linux boxes that run the broker, backend, console and router for a site; never an ESP device). Never reuse an id. Never give two
+  its family: Wall Display `0x01xx`, Wireless Knob `0x02xx`, gateways `0x03xx`, WallkeyCore `0x04xx`, servers and site controllers `0x05xx` (the boxes that run the broker, and on Linux also the backend, console and router, for a site; the ESP MQTT Broker is one of them, a gateway never is). Never reuse an id. Never give two
   products one id: the Modbus Gateway Eth+WiFi 2.2.0-2.2.1 used the X0103's `0x0303` and the apps took it for a DALI master; the
   HSI DALI-LOGGER 0.1 did the same until it got `0x0309` (2026-11-12).
 - **hardwareRev** = what the device reports as `identity.hardwareRev` (`/api/status`; over BLE, the setup document). The apps pick the
@@ -34,9 +34,9 @@ library while they differ.
 |---|---|---|---|
 | Wall Display | `0x01xx` | 0x0101 - 0x0105 | wall displays and their knob fronts |
 | Wireless Knob | `0x02xx` | 0x0201 - 0x0202 | wireless knobs |
-| Gateways | `0x03xx` | 0x0301 - 0x030C | DALI masters, KNX, Modbus, DMX, relay, logger, ESP MQTT broker board |
+| Gateways | `0x03xx` | 0x0301 - 0x030B (0x030C = the ESP MQTT broker's old id, never reuse) | DALI masters, KNX, Modbus, DMX, relay, logger |
 | WallkeyCore | `0x04xx` | 0x0401 | keypads |
-| Servers and site controllers | `0x05xx` | 0x0501 (0x0502 reserved) | Linux boxes that run the broker, backend, console and router for a site; never an ESP device |
+| Servers and site controllers | `0x05xx` | 0x0501, 0x0503 (0x0502 reserved) | the boxes that run a site's broker: Linux edge servers (also backend, console, router) and the ESP MQTT broker board; never a gateway |
 
 Reserved in the servers family (owner, 2026-12-28):
 
@@ -67,7 +67,7 @@ Reserved in the servers family (owner, 2026-12-28):
 | DALI-LOGGER | net, sniff_a, sniff_b, ui | 0x0309 | - | DALI-LOGGER-6L | HSI DALI-LOGGER: 6-line DALI monitor, receive-only, on the HSI-GEARS V3 board (firmware 0.1 used 0x0303 by mistake until 2026-11-12; never accept it as legacy, it is the X0103's) | HSI-DALI_MONITOR-LOGGER_LIVE_viaMQTT |
 | DMX90108 | net, dmx | 0x030A | - | 90108-u10 | DMX Master 90108: U10 network chip (ESP32-S3) + U5 DMX engine (ESP32), one-way DMX output | DMX-Master-90108, branch HSI-DMX-Effects-Format |
 | RELAY90112 | net | 0x030B | - | 90112-V2000 | HSI Relay 90112 (Relaybox V2000): 4 relays, Ethernet (ENC28J60) or Wi-Fi, ESP32-S3, one chip (OTA role net) | Relay-MQTT---90112, branch feature/Rust-MQTT-Client (Rust MQTT client; feature/ble-setup = same code on AsyncMqttClient) |
-| MQTTBROKER | net | 0x030C | - | MQTT-BROKER-V3 | HSI ESP MQTT Broker V3 board (ESP32-S3-WROOM-1 N16R8 + W5500 Ethernet, Wi-Fi, BLE setup), one chip (OTA role net) | MQTT_Broker_ESP |
+| MQTTBROKER | net | 0x0503 | 0x030C | MQTT-BROKER-V3 | HSI ESP MQTT Broker V3 board (ESP32-S3-WROOM-1 N16R8 + W5500 Ethernet, Wi-Fi, BLE setup), one chip (OTA role net) | MQTT_Broker_ESP |
 | WallkeyCore | main | 0x0401 | 4 | WALLKEY (variant = panel model) | WallkeyCore keypads M9.8B, X9.6B, M15.D2.4B, M15.D1.4B | HSI-WallkeyCore |
 | EDGEK1 | main | 0x0501 | - | EDGE-K1MINI | HSI Edge Server, KickPi K1 Mini (RK3568, 4+32 GB): broker, backend, console and router in one Linux box; one image (OTA role 0, main) | HSI-Edge-Server |
 | X20 | main | - | - | X20-ESP12 | X20 8-button panel (ESP8266) | X20 |
