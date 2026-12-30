@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.12",
-    "installer":  "AutoRASM_Setup_4.0.12.exe",
-    "sha256":  "2e1d8e3ee54f9c47b1d02a39997263175ded46f42de93277ef2ef375eddf8d75",
-    "size":  56626998,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.12/AutoRASM_Setup_4.0.12.exe",
-    "notes":  "New: a text looks the same while you edit it as after you finish. HATCHEDIT adds missed areas to the same hatch: click the hatch, type HATCHEDIT, click the missed outlines, press Enter. Copy and paste work on a layout sheet. On a PC without Excel, AutoRASM draws a changed Excel table itself. Printing to a PDF printer gives sharp letters and curves, and a lineweight set to 0.00 prints as the thinnest line. Fixed: interface lines no longer run through pop-up windows. A narrow hatch is picked when the mouse is on it, not its outline. BACKPANEL accepts a straight light whose ends are closed with a line. Known issues: AutoRASM can close by itself while opening some drawings, as in 4.0.11; the fix is planned for 4.0.13. Door blocks are not included yet. Copying on a sheet with Ctrl+C leaves out viewports; use COPY for them. Without Excel, a changed table shows no shapes, charts, pictures or colours set by a formula."
+    "version":  "4.0.13",
+    "installer":  "AutoRASM_Setup_4.0.13.exe",
+    "sha256":  "a9909384ed273d35fc10c27886ce49f6339d9bc26b15e28c189241b23cd6df0b",
+    "size":  56650102,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.13/AutoRASM_Setup_4.0.13.exe",
+    "notes":  "New: double doors with two leaf widths in the Block Library. 14 blocks now come with the program: doors, a window, chairs, a double downlight, track connectors, an end cap and a hanging system; right-click one to edit or delete it. The Open and Save windows remember how you sort the files, also after a restart. Fixed: drawings with insulation lines (BATTING) could close AutoRASM while zooming and panning; they are smooth now. Known issues: a dashed polyline with its own width is drawn as a thin line. Copying on a sheet with Ctrl+C leaves out viewports; use COPY for them. Without Excel, a changed table shows no shapes, charts, pictures or colours set by a formula."
 }
