@@ -1,8 +1,8 @@
 {
-    "version":  "4.0.13",
-    "installer":  "AutoRASM_Setup_4.0.13.exe",
-    "sha256":  "a9909384ed273d35fc10c27886ce49f6339d9bc26b15e28c189241b23cd6df0b",
-    "size":  56650102,
-    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.13/AutoRASM_Setup_4.0.13.exe",
-    "notes":  "New: double doors with two leaf widths in the Block Library. 14 blocks now come with the program: doors, a window, chairs, a double downlight, track connectors, an end cap and a hanging system; right-click one to edit or delete it. The Open and Save windows remember how you sort the files, also after a restart. Fixed: drawings with insulation lines (BATTING) could close AutoRASM while zooming and panning; they are smooth now. Known issues: a dashed polyline with its own width is drawn as a thin line. Copying on a sheet with Ctrl+C leaves out viewports; use COPY for them. Without Excel, a changed table shows no shapes, charts, pictures or colours set by a formula."
+    "version":  "4.0.14",
+    "installer":  "AutoRASM_Setup_4.0.14.exe",
+    "sha256":  "2dbbb68a942c59f14f8f454870087ec0c07020e1f0e0d66f32fe7e0aa70508a6",
+    "size":  56740556,
+    "url":  "https://github.com/HSI-Lighting/release/releases/download/autorasm-v4.0.14/AutoRASM_Setup_4.0.14.exe",
+    "notes":  "New: import several pages of a PDF at once, side by side, with smooth placing. Nesting packs the parts in rows, so a good layout is ready in a few seconds; straight parts can share one cut line, and Search longer keeps looking for 30 or 90 seconds. Light Count also reads lights named with one or two letters, and a click on a light\u0027s name marks only that light in the drawing. Faster: zooming in very big drawings, making a block from a very large number of objects, and saving big DWG files. Fixed: Light Count could close AutoRASM on huge PDF pages. Before a DWG save AutoRASM checks that the PC has enough memory, and leaves the file untouched if it has not. Known issues: opening a very large DWG on a PC with little free memory can close AutoRASM. A dashed polyline with its own width is drawn as a thin line. Copying on a sheet with Ctrl+C leaves out viewports; use COPY for them. Without Excel, a changed table shows no shapes, charts, pictures or colours set by a formula."
 }
